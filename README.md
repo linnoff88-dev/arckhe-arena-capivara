@@ -1,6 +1,6 @@
 # Arena da Capivara
 
-[![Arena da Capivara](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-arena-capivara/guia/)
+[![Arena da Capivara](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-arena-capivara/guia/index.html)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -43,6 +43,6 @@ python3 arena/galeria.py         # resultados/index.html (+ en/ es/)
 
 Os confrontos (`resultados/pares/`) não vão para o repositório; o `renderizar.py` recria.
 
-Projeto irmão, da mesma palestra: [Tríade Letal](https://linnoff88-dev.github.io/arckhe-arena-capivara/guia/), quando um agente de IA pode vazar seus dados.
+Projeto irmão, da mesma palestra: [Tríade Letal](https://linnoff88-dev.github.io/arckhe-arena-capivara/guia/index.html), quando um agente de IA pode vazar seus dados.
 
-Licença MIT · [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-arena-capivara/guia/)
+Licença MIT · [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-arena-capivara/guia/index.html)
