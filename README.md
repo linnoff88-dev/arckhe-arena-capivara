@@ -45,4 +45,4 @@ Os confrontos (`resultados/pares/`) não vão para o repositório; o `renderizar
 
 Projeto irmão, da mesma palestra: [Tríade Letal](https://linnoff88-dev.github.io/arckhe-arena-capivara/guia/), quando um agente de IA pode vazar seus dados.
 
-Licença MIT · [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-arena-capivara)
+Licença MIT · [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-arena-capivara/guia/)
