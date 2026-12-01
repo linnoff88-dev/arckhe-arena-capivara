@@ -1,25 +1,26 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Arena del Capibara ê¢â¬â êÂ¿quêÂ© IA dibuja el mejor capibara en bicicleta?</title>
 <meta name="description" content="Benchmark abierto inspirado en el pelêÂ­cano de Simon Willison: 19 modelos (locales, Claude y Codex) dibujan un capibara en bicicleta en SVG y un juez ciego los compara de dos en dos. Kit para correr en tu PC.">
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/
-<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/
-<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-arena-capivara/
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-arena-capivara/
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-arena-capivara/
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#E2A23B; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#b9791d; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
@@ -50,7 +51,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(226,162,59,.12)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:760px){nav .links a.sec{display:none}}
   @media(max-width:520px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap} nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between} nav .btn{padding:.45em .7em;font-size:.82rem} .tgl{width:34px;height:34px}}
@@ -82,7 +83,7 @@
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:26px}
   .step>div,.card{min-width:0}
   p code,li code,td code{overflow-wrap:anywhere}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .ex{display:grid;grid-template-columns:1fr 1fr;gap:18px}
@@ -115,7 +116,7 @@
     <a class="sec" href="#metodo">Crea el tuyo</a>
     <span class="lang"><a href="../">PT</a><a href="../en/">EN</a><a class="on" href="./">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Cambiar tema" title="Cambiar tema">ê°Å¸Åâ¢</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/arena-capivara" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-arena-capivara" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -131,7 +132,7 @@
         <a class="btn ghost" href="#guia">Ejecutar en mi PC</a>
       </div>
     </div>
-    <figure><img src="../assets/banner-es.jpg" alt="Arena del Capibara: las IA dibujan un capibara en bicicleta"></figure>
+    <figure><img src="../assets/../capa/capa.png" alt="Arena del Capibara: las IA dibujan un capibara en bicicleta"></figure>
   </div>
 </header>
 
@@ -139,7 +140,7 @@
   <span class="chip">QuêÂ© es</span>
   <h2>Una prueba tonta que revela mucho</h2>
   <p class="sub">Simon Willison evalêÂºa cada modelo nuevo pidiêÂ©ndole "un SVG de un pelêÂ­cano andando en bicicleta". No confêÂ­a en las tablas de clasificaciêÂ³n; prefiere una prueba propia que êÂ©l mismo entiende. Google ya mostrêÂ³ su pelêÂ­cano en una presentaciêÂ³n principal, asêÂ­ que cambiamos el animal.</p>
-  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/banner-grade-es.jpg" alt="El mismo pedido, juez a ciegas, dos êÂ³rdenes, ranking, modelos locales, crea el tuyo" loading="lazy" style="width:100%;display:block"></figure>
+  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/../capa/capa.png" alt="El mismo pedido, juez a ciegas, dos êÂ³rdenes, ranking, modelos locales, crea el tuyo" loading="lazy" style="width:100%;display:block"></figure>
   <div class="grid g3">
     <div class="card"><h3>ê°Å¸Â¦Â« DifêÂ­cil a propêÂ³sito</h3><p>Un modelo de texto no dibuja: escribe cêÂ³digo. Es difêÂ­cil imaginar una bicicleta, difêÂ­cil dibujar un capibara y los capibaras no pedalean. AsêÂ­ se ve de inmediato quiêÂ©n entiende las formas y la composiciêÂ³n.</p></div>
     <div class="card"><h3>ê¢Å¡âê¯Â¸Â Juez a ciegas, dos êÂ³rdenes</h3><p>El juez solo ve "A" y "B", sin nombres. Cada par aparece dos veces, intercambiando los lados, para anular la tendencia a preferir la izquierda. Un segundo juez de otra empresa vuelve a evaluar una muestra.</p></div>
@@ -202,7 +203,7 @@
   <div class="step"><div class="b">1</div><div>
     <h3>Descarga el kit</h3>
     <p>Los resultados de nuestra ronda vienen incluidos en <code>resultados/</code>. Elimina la carpeta si quieres empezar desde cero.</p>
-<pre><span class="k">git clone https://github.com/linnoff88-dev/arena-capivara</span>
+<pre><span class="k">git clone https://github.com/linnoff88-dev/arckhe-arena-capivara</span>
 <span class="k">cd arena-capivara</span>
 <span class="k">rm -rf resultados && mkdir -p resultados/{svgs,respostas,png,pares}</span>  <span class="c"># opcional: arena limpia</span></pre>
   </div></div>
@@ -251,7 +252,7 @@
   <div class="phase"><div class="tag">5</div><div class="d"><strong>Juez a ciegas, en ambos êÂ³rdenes, y mide el sesgo</strong><span>Oculta los nombres, intercambia los lados y publica cuêÂ¡ntas veces ganêÂ³ la opciêÂ³n de la izquierda. Usa un segundo juez e indica cuêÂ¡nto coincidieron.</span></div></div>
   <div class="phase"><div class="tag">6</div><div class="d"><strong>Una ronda es una instantêÂ¡nea</strong><span>Si vuelves a ejecutarla, los dibujos cambian. Para tomar una decisiêÂ³n importante, haz de 3 a 5 intentos por modelo.</span></div></div>
   <div class="phase"><div class="tag">7</div><div class="d"><strong>Cambia el tema cuando se vuelva famoso</strong><span>Una prueba que se vuelve noticia acaba incorporêÂ¡ndose al entrenamiento. El pelêÂ­cano se convirtiêÂ³ en capibara; el capibara tambiêÂ©n cambiarêÂ¡.</span></div></div>
-  <div class="card" style="margin-top:18px"><h3>Adapta la prueba a otra tarea</h3><p>Cambia el texto de <code>arena/prompt.txt</code> y la pregunta del juez (<code>PERGUNTA</code> en <code>arena/julgar.py</code>). Si el resultado es texto y no un dibujo, omite <code>renderizar.py</code> y pêÂ­dele al juez que lea ambas respuestas. Para usar el historial de Claude Code como prueba, consulta <a href="https://linnoff88-dev.github.io/ target="_blank" rel="noopener">personal-benchmark</a>.</p></div>
+  <div class="card" style="margin-top:18px"><h3>Adapta la prueba a otra tarea</h3><p>Cambia el texto de <code>arena/prompt.txt</code> y la pregunta del juez (<code>PERGUNTA</code> en <code>arena/julgar.py</code>). Si el resultado es texto y no un dibujo, omite <code>renderizar.py</code> y pêÂ­dele al juez que lea ambas respuestas. Para usar el historial de Claude Code como prueba, consulta <a href="https://linnoff88-dev.github.io/arckhe-arena-capivara/ target="_blank" rel="noopener">personal-benchmark</a>.</p></div>
 </div></section>
 
 <section id="roadmap"><div class="wrap">
@@ -261,14 +262,14 @@
   <div class="phase"><div class="tag">Hecho</div><div class="d"><strong>Ronda 1 êÂ· 05/10/2026</strong><span>19 modelos, un intento por modelo, juez Claude Sonnet 5.5 + muestra con GPT-6 Luna.</span></div></div>
   <div class="phase"><div class="tag">Siguiente</div><div class="d"><strong>Tres intentos por modelo</strong><span>Para distinguir un buen modelo de un dibujo afortunado.</span></div></div>
   <div class="phase"><div class="tag">Idea</div><div class="d"><strong>Rondas de la comunidad</strong><span>Cada persona ejecuta la prueba con su computadora y los modelos que tiene; el ranking reêÂºne las rondas.</span></div></div>
-  <div class="phase"><div class="tag">Hermano</div><div class="d"><strong>TrêÂ­ada Letal</strong><span>De la misma presentaciêÂ³n: cuêÂ¡ndo un agente de IA puede filtrar tus datos. <a href="https://linnoff88-dev.github.io/ target="_blank" rel="noopener">Ver la lista de verificaciêÂ³n</a></span></div></div>
+  <div class="phase"><div class="tag">Hermano</div><div class="d"><strong>TrêÂ­ada Letal</strong><span>De la misma presentaciêÂ³n: cuêÂ¡ndo un agente de IA puede filtrar tus datos. <a href="https://linnoff88-dev.github.io/arckhe-arena-capivara/ target="_blank" rel="noopener">Ver la lista de verificaciêÂ³n</a></span></div></div>
 </div></section>
 
 <footer>
   <div class="wrap">
     <div class="pill">Python</div><div class="pill">Ollama</div><div class="pill">Claude Code êÂ· Codex</div>
     <p style="margin-top:18px">Arena del Capibara êÂ· inspirada en el pelêÂ­cano de Simon Willison êÂ· kit MIT êÂ·
-      <a href="https://github.com/linnoff88-dev/arena-capivara">linnoff88-dev/arena-capivara</a> êÂ·
+      <a href="https://github.com/linnoff88-dev/arckhe-arena-capivara">linnoff88-dev/arena-capivara</a> êÂ·
       <a href="https://ARCKHê AI">ARCKHê AI</a></p>
   </div>
 </footer>

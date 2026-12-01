@@ -1,6 +1,6 @@
 # Arena del Capibara
 
-[![Arena del Capibara](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/
+[![Arena del Capibara](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-arena-capivara/
 
 **�Y?��Y?� [Português](README.md) · �Y?��Y?� [English](README.en.md) · �Y?��Y?� [Español](README.es.md)**
 
@@ -10,8 +10,8 @@ Inspirado en el benchmark del pelícano en bicicleta de Simon Willison.
 
 ## �Y"- Guía y resultados
 
-- Guía (qué es, cómo correrlo, cómo armar tu propio benchmark): **https://linnoff88-dev.github.io/
-- Resultados de la ronda 1 (ranking, galería, código de cada SVG): **https://linnoff88-dev.github.io/
+- Guía (qué es, cómo correrlo, cómo armar tu propio benchmark): **https://linnoff88-dev.github.io/arckhe-arena-capivara/
+- Resultados de la ronda 1 (ranking, galería, código de cada SVG): **https://linnoff88-dev.github.io/arckhe-arena-capivara/
 
 ## Ronda 1 (05/10/2026)
 
@@ -25,13 +25,13 @@ Inspirado en el benchmark del pelícano en bicicleta de Simon Willison.
 | 6 | GPT-5.5 | suscripción ChatGPT/Codex | 71% |
 | 7 | Claude Sonnet 5.5 | suscripción Claude | 65% |
 
-Tabla completa (18 modelos con SVG válido; Command R 35B no entregó) en la [página de resultados](https://linnoff88-dev.github.io/ Juez: Claude Sonnet 5.5, 306 enfrentamientos. Un segundo juez (GPT-6 Luna) coincidió en el 92% de los 64 que rehízo. El lado izquierdo ganó el 49,7% (sin sesgo de posición). Un intento por modelo: es una foto, no una sentencia. El pedido y la pregunta del juez están en portugués.
+Tabla completa (18 modelos con SVG válido; Command R 35B no entregó) en la [página de resultados](https://linnoff88-dev.github.io/arckhe-arena-capivara/ Juez: Claude Sonnet 5.5, 306 enfrentamientos. Un segundo juez (GPT-6 Luna) coincidió en el 92% de los 64 que rehízo. El lado izquierdo ganó el 49,7% (sin sesgo de posición). Un intento por modelo: es una foto, no una sentencia. El pedido y la pregunta del juez están en portugués.
 
 ## Correrlo en tu PC
 
 ```bash
 pip install cairosvg pillow
-git clone https://github.com/linnoff88-dev/arena-capivara && cd arena-capivara
+git clone https://github.com/linnoff88-dev/arckhe-arena-capivara && cd arena-capivara
 # edita arena/modelos.json con los modelos que tienes
 python3 arena/gerar.py           # pide el dibujo a cada modelo
 python3 arena/renderizar.py      # SVG -> PNG + enfrentamientos A|B
@@ -43,6 +43,6 @@ python3 arena/galeria.py         # resultados/index.html (+ en/ es/)
 
 Las imágenes de los enfrentamientos (`resultados/pares/`) no están en el repositorio; `renderizar.py` las recrea.
 
-Proyecto hermano, de la misma charla: [Tríada Letal](https://linnoff88-dev.github.io/ cuando un agente de IA puede filtrar tus datos.
+Proyecto hermano, de la misma charla: [Tríada Letal](https://linnoff88-dev.github.io/arckhe-arena-capivara/ cuando un agente de IA puede filtrar tus datos.
 
 Licencia MIT · [ARCKH� AI](https://ARCKH� AI)

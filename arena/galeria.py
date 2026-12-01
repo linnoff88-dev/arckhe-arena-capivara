@@ -97,7 +97,7 @@ TXT = {
 }
 
 CSS = """
-:root{--bg:#0b0d10;--card:#13171c;--line:#232a33;--tx:#e8e6e1;--mut:#9aa3ad;--amb:#E2A23B;--sky:#38bdf8;--pro:#cbd5e1}
+:root{--bg:#0b0d10;--card:#13171c;--line:#232a33;--tx:#e8e6e1;--mut:#9aa3ad;--amb:#6C67BD;--sky:#697B93;--pro:#cbd5e1}
 body.light{--bg:#f7f5f0;--card:#fff;--line:#e3ded3;--tx:#1d1d1b;--mut:#5d636b;--pro:#b45309}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 Inter,system-ui,sans-serif}
 h1,h2,h3{font-family:Sora,Inter,sans-serif;line-height:1.2}a{color:var(--amb)}
@@ -204,9 +204,9 @@ def pagina(lg, dados, prompt, data):
     return f"""<!doctype html><html lang="{t['lang']}"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>{t['title']}</title>
 <meta name="description" content="{html.escape(t['lead'].format(n=n))}">
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/
-<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/
-<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-arena-capivara/
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-arena-capivara/
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-arena-capivara/
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Sora:wght@700;800&family=JetBrains+Mono&display=swap" rel="stylesheet">
 <style>{CSS}</style></head><body>
 <nav><div class="wrap"><a class="logo" href="{guia}">ê°Å¸Â¦Â« Arena da Capivara</a><span class="mut">|</span>
@@ -223,7 +223,7 @@ def pagina(lg, dados, prompt, data):
 {local}{duelo}
 <section><h2>{t['galeria']}</h2><div class="gal">{gal}</div></section>
 </main>
-<footer class="wrap">{t['rodape']} <a href="https://github.com/linnoff88-dev/arena-capivara">github.com/linnoff88-dev/arena-capivara</a> êÂ· <a href="{guia}">{t['guia']}</a> êÂ· <a href="https://ARCKHê AI" target="_blank" style="color:var(--sky)">ARCKHê AI</a></footer>
+<footer class="wrap">{t['rodape']} <a href="https://github.com/linnoff88-dev/arckhe-arena-capivara">github.com/linnoff88-dev/arckhe-arena-capivara</a> êÂ· <a href="{guia}">{t['guia']}</a> êÂ· <a href="https://ARCKHê AI" target="_blank" style="color:var(--sky)">ARCKHê AI</a></footer>
 <script>
 const tgBtn=document.getElementById('tg');
 function aplicaTema(l){{document.body.classList.toggle('light',l);tgBtn.textContent=l?'ê¢Ëâ¬ê¯Â¸Â':'ê°Å¸Åâ¢'}}

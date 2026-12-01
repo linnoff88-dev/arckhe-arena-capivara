@@ -11,11 +11,11 @@ Entregas:
 Short: NêÆO publicar; protêÂ³tipo sêÂ³ se sobrar, pendêÂªncia dita ao Nei.
 
 ## CritêÂ©rio de pronto (nêÂ­vel 3)
-- `ls ~/projetos/arena-capivara/resultados/svgs/*.svg | wc -l` ê¢â â ê¢â°Â¥ 15
+- `ls ~/projetos/arckhe-arena-capivara/resultados/svgs/*.svg | wc -l` ê¢â â ê¢â°Â¥ 15
 - `python3 arena/ranking.py --tabela` ê¢â â imprime tabela com ê¢â°Â¥ 15 modelos e taxa de vitêÂ³ria
 - `jq length resultados/julgamentos.jsonl` equivalente: `wc -l resultados/julgamentos.jsonl` ê¢â â ê¢â°Â¥ 2êâ pares vêÂ¡lidos êâ 0,9
 - concordêÂ¢ncia juiz Claude êâ Codex publicada na pêÂ¡gina de resultados
-- `curl -s -o /dev/null -w '%{http_code}' https://linnoff88-dev.github.io/ ê¢â â 200 (idem /guia/en/, /guia/es/, /resultados/)
-- `curl -s ... https://linnoff88-dev.github.io/ ê¢â â 200 (idem en/es)
+- `curl -s -o /dev/null -w '%{http_code}' https://linnoff88-dev.github.io/arckhe-arena-capivara/ ê¢â â 200 (idem /guia/en/, /guia/es/, /resultados/)
+- `curl -s ... https://linnoff88-dev.github.io/arckhe-arena-capivara/ ê¢â â 200 (idem en/es)
 - `python3 ~/projetos/triade-letal/inventario.py --demo` ê¢â â sai 0 e imprime tabela
 - portal: `git -C ~/projetos/portal log origin/main --oneline -5` contêÂ©m commit de arena-capivara e triade-letal
