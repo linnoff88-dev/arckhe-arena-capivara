@@ -1,6 +1,6 @@
 # Capybara Arena
 
-[![Capybara Arena](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-arena-capivara/
+[![Capybara Arena](https://linnoff88-dev.github.io/arckhe-arena-capivara/guia/)](https://linnoff88-dev.github.io/arckhe-arena-capivara/
 
 **ðŸ‡§ðŸ‡· [Português](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [Espaê±ol](README.es.md)**
 

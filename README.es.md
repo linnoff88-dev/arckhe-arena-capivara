@@ -1,6 +1,6 @@
 # Arena del Capibara
 
-[![Arena del Capibara](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-arena-capivara/
+[![Arena del Capibara](https://linnoff88-dev.github.io/arckhe-arena-capivara/guia/)](https://linnoff88-dev.github.io/arckhe-arena-capivara/
 
 **�Y?��Y?� [Português](README.md) · �Y?��Y?� [English](README.en.md) · �Y?��Y?� [Español](README.es.md)**
 
