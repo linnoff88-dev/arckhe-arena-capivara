@@ -105,7 +105,7 @@ h1,h2,h3{font-family:Sora,Inter,sans-serif;line-height:1.2}a{color:var(--amb)}
 nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 nav .wrap{display:flex;gap:12px;align-items:center;height:56px;flex-wrap:nowrap;overflow:hidden}
 nav .logo{font-weight:700;color:var(--amb);text-decoration:none;white-space:nowrap}
-nav .inema{color:var(--sky);text-decoration:none;font-weight:600}nav .pro{color:var(--pro);text-decoration:none;font-weight:700}
+nav .arckhé{color:var(--sky);text-decoration:none;font-weight:600}nav .pro{color:var(--pro);text-decoration:none;font-weight:700}
 nav .sp{flex:1}nav .lang a{color:var(--mut);text-decoration:none;margin-left:6px;font-size:14px}nav .lang a.on{color:var(--amb);font-weight:700}
 nav button{background:none;border:1px solid var(--line);color:var(--tx);border-radius:8px;padding:4px 8px;cursor:pointer}
 header{padding:48px 0 16px}header h1{font-size:clamp(28px,5vw,46px);margin:0 0 12px}.lead{color:var(--mut);font-size:18px;max-width:760px}
@@ -204,13 +204,13 @@ def pagina(lg, dados, prompt, data):
     return f"""<!doctype html><html lang="{t['lang']}"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>{t['title']}</title>
 <meta name="description" content="{html.escape(t['lead'].format(n=n))}">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/arena-capivara/resultados/">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/arena-capivara/resultados/en/">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/arena-capivara/resultados/es/">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-arena-capivara/resultados/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-arena-capivara/resultados/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-arena-capivara/resultados/es/">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Sora:wght@700;800&family=JetBrains+Mono&display=swap" rel="stylesheet">
 <style>{CSS}</style></head><body>
 <nav><div class="wrap"><a class="logo" href="{guia}">🦫 Arena da Capivara</a><span class="mut">|</span>
-<a class="inema" href="https://linnoff88-dev.github.io/arckhe-arena-capivara" target="_blank">ARCKHÉ AI.CLUB</a><span class="mut">-</span><a class="pro" href="https://linnoff88-dev.github.io/arckhe-arena-capivara" target="_blank">PRO</a>
+<a class="arckhé" href="https://linnoff88-dev.github.io/arckhe-arena-capivara" target="_blank">ARCKHÉ AI.CLUB</a><span class="mut">-</span><a class="pro" href="https://linnoff88-dev.github.io/arckhe-arena-capivara" target="_blank">PRO</a>
 <span class="sp"></span><a class="sec" href="{guia}">{t['guia']}</a><span class="lang">{langs}</span>
 <button id="tg" aria-label="tema">🌙</button></div></nav>
 <header class="wrap"><h1>{t['h1']}</h1><p class="lead">{t['lead'].format(n=n)}</p>
@@ -223,7 +223,7 @@ def pagina(lg, dados, prompt, data):
 {local}{duelo}
 <section><h2>{t['galeria']}</h2><div class="gal">{gal}</div></section>
 </main>
-<footer class="wrap">{t['rodape']} <a href="https://github.com/inematds/arena-capivara">github.com/linnoff88-dev/arena-capivara</a> · <a href="{guia}">{t['guia']}</a> · <a href="https://linnoff88-dev.github.io/arckhe-arena-capivara" target="_blank" style="color:var(--sky)">ARCKHÉ AI.CLUB</a></footer>
+<footer class="wrap">{t['rodape']} <a href="https://github.com/inematds/arena-capivara">github.com/linnoff88-dev/arena-capivara</a> · <a href="{guia}">{t['guia']}</a> · <a href="https://linnoff88-dev.github.io/arckhe-arena-capivara" target="_blank" style="color:var(--sky)">Arckhé AI.CLUB</a></footer>
 <script>
 const tgBtn=document.getElementById('tg');
 function aplicaTema(l){{document.body.classList.toggle('light',l);tgBtn.textContent=l?'☀️':'🌙'}}
