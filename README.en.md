@@ -45,4 +45,4 @@ The matchup images (`resultados/pares/`) are not in the repository; `renderizar.
 
 Sister project from the same talk: [Lethal Trifecta](https://linnoff88-dev.github.io/arckhe-arena-capivara/ when an AI agent can leak your data.
 
-MIT license Â· [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/)
+MIT license Â· [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-arena-capivara/arckhe-ai/)

@@ -210,7 +210,7 @@ def pagina(lg, dados, prompt, data):
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Sora:wght@700;800&family=JetBrains+Mono&display=swap" rel="stylesheet">
 <style>{CSS}</style></head><body>
 <nav><div class="wrap"><a class="logo" href="{guia}">🦫 Arena da Capivara</a><span class="mut">|</span>
-<a class="arckhé" href="https://linnoff88-dev.github.io/arckhe-arena-capivara" target="_blank">ARCKHÉ AI.CLUB</a><span class="mut">-</span><a class="pro" href="https://linnoff88-dev.github.io/arckhe-arena-capivara" target="_blank">PRO</a>
+<a class="arckhé" href="https://linnoff88-dev.github.io/arckhe-arena-capivara/arckhe-arena-capivara" target="_blank">ARCKHÉ AI</a><span class="mut">-</span><a class="pro" href="https://linnoff88-dev.github.io/arckhe-arena-capivara/arckhe-arena-capivara" target="_blank">PRO</a>
 <span class="sp"></span><a class="sec" href="{guia}">{t['guia']}</a><span class="lang">{langs}</span>
 <button id="tg" aria-label="tema">🌙</button></div></nav>
 <header class="wrap"><h1>{t['h1']}</h1><p class="lead">{t['lead'].format(n=n)}</p>
@@ -223,7 +223,7 @@ def pagina(lg, dados, prompt, data):
 {local}{duelo}
 <section><h2>{t['galeria']}</h2><div class="gal">{gal}</div></section>
 </main>
-<footer class="wrap">{t['rodape']} <a href="https://github.com/inematds/arena-capivara">github.com/linnoff88-dev/arena-capivara</a> · <a href="{guia}">{t['guia']}</a> · <a href="https://linnoff88-dev.github.io/arckhe-arena-capivara" target="_blank" style="color:var(--sky)">Arckhé AI.CLUB</a></footer>
+<footer class="wrap">{t['rodape']} <a href="https://github.com/linnoff88-dev/arckhe-arena-capivara">github.com/linnoff88-dev/arckhe-arena-capivara</a> · <a href="{guia}">{t['guia']}</a> · <a href="https://linnoff88-dev.github.io/arckhe-arena-capivara/arckhe-arena-capivara" target="_blank" style="color:var(--sky)">Arckhé AI</a></footer>
 <script>
 const tgBtn=document.getElementById('tg');
 function aplicaTema(l){{document.body.classList.toggle('light',l);tgBtn.textContent=l?'☀️':'🌙'}}
